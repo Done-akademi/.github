@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.png">
-    <img alt="Done Akademi — internal academy of Done Dynamics" src="./banner-light.png" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Done-akademi/.github/main/profile/banner-dark.png">
+    <img alt="Done Akademi — internal academy of Done Dynamics" src="https://raw.githubusercontent.com/Done-akademi/.github/main/profile/banner-light.png" width="100%">
   </picture>
 </p>
 
